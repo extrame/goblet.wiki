@@ -29,8 +29,10 @@ SingleController指向一个单独的url节点，定义方式是在Controller里
 
 `注意`
 SingleController的goblet.Render指向一个具体的渲染模板文件
+
 #### Get函数
 Get函数指向该Controller的Get方法
+
 #### Post函数
 Get函数指向该Controller的Post方法
 
@@ -43,25 +45,31 @@ RestController指向一个满足类似ROR的Rest Controller定义的url节点，
 * New(cx *Context)函数 `或者`
 * UpdateMany(*Context)函数 `或者`	
 * Create(cx *Context)函数
+
 #### Read函数
 Read函数指向该Controller的Read方法
 * URL：controller/id.html,url path的最后一个部分会被作为id传入函数
 * HTTP方法:GET
+
 #### ReadMany函数
 ReadMany函数指向该Controller的ReadMany方法
 * URL：controller.html
 * HTTP方法:GET
+
 #### New函数
 New函数指向该Controller的New方法
 * URL：controller/new.html
 * HTTP方法:GET
+
 #### UpdateMany函数
 UpdateMany函数指向该Controller的UpdateMany方法
 * URL：controller.html
 * HTTP方法:PUT
+
 #### Create函数
 Create函数指向该Controller的Create方法
 * URL：controller.html
 * HTTP方法:POST
+
 ### GroupController
 GroupController指向一个url节点，该节点使用一个目录作为渲染的根目录，并根据url调取具体的函数，例如示例所示的Controller，如果实现
