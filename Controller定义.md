@@ -29,10 +29,8 @@ SingleController指向一个单独的url节点，定义方式是在Controller里
 
 `注意`
 SingleController的goblet.Render指向一个具体的渲染模板文件
-
 #### Get函数
 Get函数指向该Controller的Get方法
-
 #### Post函数
 Get函数指向该Controller的Post方法
 
@@ -65,6 +63,12 @@ New函数指向该Controller的New方法
 UpdateMany函数指向该Controller的UpdateMany方法
 * URL：controller.html
 * HTTP方法:PUT
+
+#### DeleteMany函数
+UpdateMany函数指向该Controller的DeleteMany方法
+* URL：controller.html
+* HTTP方法:DELETE
+
 
 #### Create函数
 Create函数指向该Controller的Create方法
