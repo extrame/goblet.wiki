@@ -88,4 +88,4 @@ Create函数指向该Controller的Create方法
 * HTTP方法:POST
 
 ### GroupController
-GroupController指向一个url节点，该节点使用一个目录作为渲染的根目录，并根据url调取具体的函数，例如示例所示的Controller，如果实现
+GroupController指向一个url节点，该节点使用一个目录作为渲染的根目录，并根据url调取具体的函数，例如示例所示的Controller，如果实现Test函数，则将url中/controller/test指向该函数
