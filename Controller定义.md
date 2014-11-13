@@ -18,11 +18,11 @@
   * goblet.RestController
   * goblet.GroupController
 
-     以上四种成员变量都不是必须指定的，默认规则如下：
-     * url默认指向Controller同名路径（区分大小写）
-     * render默认指向渲染模板路径下的同名路径（区分大小写）
-     * Layout默认使用“default”模板
-     * Controller类型如果没有指定，首先检查是否实现Get或者Post函数，判定是否是SingleController；再看是否实现了RestController的相关函数，判定是否是SingleController；最次判定为GroupController
+>    以上四种成员变量都不是必须指定的，默认规则如下：
+>    * url默认指向Controller同名路径（区分大小写）
+>    * render默认指向渲染模板路径下的同名路径（区分大小写）
+>    * Layout默认使用“default”模板
+>    * Controller类型如果没有指定，首先检查是否实现Get或者Post函数，判定是否是SingleController；再看是否实现了RestController的相关函数，判定是否是SingleController；最次判定为GroupController
 
 
 
